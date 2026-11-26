@@ -1,4 +1,3 @@
 This is the microcontroller I will be using to control the drone.
 
-[ESP-32 Devkit Drawing.pdf](https://github.com/user-attachments/files/35426396/ESP-32.Devkit.Drawing.pdf)
-![alt](url)
+<img width="3300" height="2550" alt="ESP-32 Devkit Drawing" src="https://github.com/user-attachments/assets/2a7cb4c8-2146-4081-9005-d2e1604da183" />

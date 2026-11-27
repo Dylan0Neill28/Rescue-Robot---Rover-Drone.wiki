@@ -16,7 +16,7 @@ Rather than documenting only the finished product, I want to show how the system
 
 Documentation covering the design and construction of the aerial vehicle.
 
-- [Drone Frame Design](https://github.com/Dylan0Neill28/Rescue-Robot---Rover-Drone/wiki/Overview%3A-Rescue%E2%80%90Robot%E2%80%90%E2%80%90%E2%80%90Rover%E2%80%90Drone/Drone-Frame-Design)
+- [Drone-Frame-Design](https://github.com/Dylan0Neill28/Rescue-Robot---Rover-Drone/wiki/Drone-Frame-Design)
 - [Motor Selection and Mounting](https://github.com/Dylan0Neill28/Rescue-Robot---Rover-Drone/wiki/Overview%3A-Rescue%E2%80%90Robot%E2%80%90%E2%80%90%E2%80%90Rover%E2%80%90Drone/Motor-Selection)
 - [Camera System](https://github.com/Dylan0Neill28/Rescue-Robot---Rover-Drone/wiki/Overview%3A-Rescue%E2%80%90Robot%E2%80%90%E2%80%90%E2%80%90Rover%E2%80%90Drone/Camera-System)
 - [Electronics Enclosure](https://github.com/Dylan0Neill28/Rescue-Robot---Rover-Drone/wiki/Overview%3A-Rescue%E2%80%90Robot%E2%80%90%E2%80%90%E2%80%90Rover%E2%80%90Drone/Electronics-Enclosure)

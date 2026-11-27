@@ -87,9 +87,3 @@ This documentation will evolve alongside the project as new components are desig
 **CAD Platform:** Onshape
 
 **Code Repository:** See the repository's Code section.
-
-## Rover 
- - [ ] In Progress
-
-## Drone
- - [X] In Progress

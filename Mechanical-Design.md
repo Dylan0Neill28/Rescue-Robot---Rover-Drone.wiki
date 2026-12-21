@@ -2,12 +2,11 @@ Documents for the drone's mechanical concepts, CAD iterations, and packaging dec
 
 ## Center Piece
 
-#### _**Design Date:**  November 2026_
-
 ## 
 
 
 ### Version 1
+#### _**Design Date:**  November 2026_
 
 #### **Purpose:** 
 The first design concept for the drone centerpiece to support the arms and organize the central layout

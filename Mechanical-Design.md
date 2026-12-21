@@ -4,8 +4,14 @@ Documents for the drone's mechanical concepts, CAD iterations, and packaging dec
 
 ### Version 1
 
-**Purpose**: 
+**Purpose**: The first design concept for the drone centerpiece to support the arms and organize the central layout
+**Design**: The center piece uses an octagonal plate with a central hole, an early geometric feature that was not yet assigned a final function.
+**Rationale**: A symmetrical layout that allowed four arms to be layed out around the center.
+**Constraint**: This was an unvalidated early concept based mainly on the ESP32 DevKit dimensions, without accounting for the full electronics layout or cable-clearance needs.
+**Validation Status**: Modeled in CAD, but not structurally or physically tested.
+**Revision Plan**: The next model would define the arm locations more clearly and increase the available space for the full electronics layout, including cable clearance.
 <img width="880" height="680" alt="CenterPieceV1" src="https://github.com/user-attachments/assets/acea043e-4fd7-4674-b2f9-b92f3f2336a8" />
+**Caption**: Centerpiece Version 1, an early octagonal concept sized around the ESP32 DevKit, before full electronics and cable clearance were considered.
 
 ## Drone Arm
 

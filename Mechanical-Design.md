@@ -19,7 +19,7 @@ This was an unvalidated early concept based mainly on the ESP32 DevKit dimension
 #### **Validation Status:** 
 Modeled in CAD, but not structurally or physically tested.
 
-####**Revision Plan:** 
+#### **Revision Plan:** 
 The next model would define the arm locations more clearly and increase the available space for the full electronics layout, including cable clearance.
 
 <img width="880" height="680" alt="CenterPieceV1" src="https://github.com/user-attachments/assets/acea043e-4fd7-4674-b2f9-b92f3f2336a8" />

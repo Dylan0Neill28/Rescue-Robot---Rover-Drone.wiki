@@ -1,4 +1,4 @@
-# Drone Frame Design
+Doccumentation for the drone's mechanical concepts, CAD iterations, and packaging decisions
 
 ## Center Piece V1
 * Note: Top and bottom center piece

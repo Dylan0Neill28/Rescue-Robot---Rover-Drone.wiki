@@ -18,7 +18,7 @@ Documents for the drone's mechanical concepts, CAD iterations, and packaging dec
 
 <img width="880" height="680" alt="CenterPieceV1" src="https://github.com/user-attachments/assets/acea043e-4fd7-4674-b2f9-b92f3f2336a8" />
 
-**Caption**: Centerpiece Version 1, an early octagonal concept sized around the ESP32 DevKit, before full electronics and cable clearance were considered.
+Centerpiece Version 1, an early octagonal concept sized around the ESP32 DevKit, before full electronics and cable clearance were considered.
 
 ## Drone Arm
 

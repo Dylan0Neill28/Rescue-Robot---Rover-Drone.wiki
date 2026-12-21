@@ -2,7 +2,10 @@ Documents for the drone's mechanical concepts, CAD iterations, and packaging dec
 
 ## Center Piece
 
+#### **Design Date:** 
+
 ## 
+
 
 ### Version 1
 

@@ -4,7 +4,7 @@ Documents for the drone's mechanical concepts, CAD iterations, and packaging dec
 
 ### Version 1
 
-####**Purpose** The first design concept for the drone centerpiece to support the arms and organize the central layout
+#### **Purpose** The first design concept for the drone centerpiece to support the arms and organize the central layout
 
 **Design**: The centerpiece uses an octagonal plate with a central hole, an early geometric feature that was not yet assigned a final function.
 

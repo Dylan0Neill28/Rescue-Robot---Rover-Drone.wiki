@@ -4,8 +4,8 @@ Documents for the drone's mechanical concepts, CAD iterations, and packaging dec
 
 ## 
 
+<h3 align="center">Version 1</h3>
 
-### Version 1
 #### _**Design Date:**  November 2026_
 
 #### **Purpose:** 

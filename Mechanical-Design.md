@@ -28,11 +28,34 @@ The next model would define the arm locations more clearly and increase the avai
 
 <img width="880" height="680" alt="CenterPieceV1" src="https://github.com/user-attachments/assets/acea043e-4fd7-4674-b2f9-b92f3f2336a8" />
 
-Centerpiece Version 1, an early octagonal concept sized around the ESP32 DevKit, before full electronics and cable clearance were considered.
+**Figure 1.** Centerpiece Version 1, an early octagonal concept sized around the ESP32 DevKit, before full electronics and cable clearance were considered.
+
+## 
 
 ## Drone Arm
 
-### Version 1
+<h3 align="center">Version 1</h3>
+
+#### _**Design Date:**  November 2026_
+
+#### **Purpose:** 
+The first design concept which were created as seperate parts from the frame, so they could be removed and replaced for maintenance or after damage.
+
+#### **Design:** 
+ach arm was modeled as a separate part attached to the centerpiece, with space reserved for a future motor mount.
+
+#### **Rationale:** 
+Making the arms seperate would make damaged parts eaier to replace and let the arm design change without reworking the entire frame.
+
+#### **Constraint:** 
+This was an unvalidated early concept. The arm-to-centerpiece interface and motor-mount-dimensions were not yet finalized. 
+
+#### **Validation Status:** 
+Modeled in CAD, but not structurally or physically tested.
+
+#### **Revision Plan:** 
+Explore cross-braced lattice geometry along the arm to develop its shape and reduce material usage.
 
 <img width="880" height="680" alt="DroneArmV1" src="https://github.com/user-attachments/assets/3a79c32c-699d-4f2a-8dd6-4f04112be5de" />
 
+**Figure 2.** Drone Arm Version 1, an early detachable-arm concept developed before the lattice geometry was added.

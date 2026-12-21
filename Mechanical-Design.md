@@ -2,7 +2,7 @@ Documents for the drone's mechanical concepts, CAD iterations, and packaging dec
 
 ## Center Piece
 
-#### **Design Date: Early December** 
+#### **Design Date: November 2026** 
 
 ## 
 

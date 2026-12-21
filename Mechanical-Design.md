@@ -6,9 +6,9 @@ Documents for the drone's mechanical concepts, CAD iterations, and packaging dec
 
 **Purpose**: The first design concept for the drone centerpiece to support the arms and organize the central layout
 
-**Design**: The center piece uses an octagonal plate with a central hole, an early geometric feature that was not yet assigned a final function.
+**Design**: The centerpiece uses an octagonal plate with a central hole, an early geometric feature that was not yet assigned a final function.
 
-**Rationale**: A symmetrical layout that allowed four arms to be layed out around the center.
+**Rationale**: A symmetrical layout that allowed four arms to be laid out around the center.
 
 **Constraint**: This was an unvalidated early concept based mainly on the ESP32 DevKit dimensions, without accounting for the full electronics layout or cable-clearance needs.
 

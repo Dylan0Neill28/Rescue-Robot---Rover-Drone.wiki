@@ -59,3 +59,5 @@ Explore cross-braced lattice geometry along the arm to develop its shape and red
 <img width="880" height="680" alt="DroneArmV1" src="https://github.com/user-attachments/assets/3a79c32c-699d-4f2a-8dd6-4f04112be5de" />
 
 **Figure 2.** Drone Arm Version 1, an early detachable-arm concept developed before the lattice geometry was added.
+
+## Electronics Enclosure
